@@ -1,0 +1,24 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports (generated at runtime)
+target/cucumber-reports/
+target/extent-reports/
+
+# Secrets (never commit credentials)
+src/test/resources/secret.properties

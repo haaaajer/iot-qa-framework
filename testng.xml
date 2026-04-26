@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="IoT QA Automation Suite" verbose="1" parallel="false">
+
+    <test name="API Tests – IoT Device Management">
+        <classes>
+            <class name="com.iot.qa.api.runners.ApiTestRunner"/>
+        </classes>
+    </test>
+
+    <test name="UI Tests – IoT Dashboard">
+        <classes>
+            <class name="com.iot.qa.ui.runners.UiTestRunner"/>
+        </classes>
+    </test>
+
+</suite>
